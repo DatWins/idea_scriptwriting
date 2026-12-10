@@ -1,6 +1,6 @@
-baseURL: "https://datwins.github.io/owl_wisdom/"
+baseURL: "https://datwins.github.io/idea_scriptwriting/"
 languageCode: "en-us"
-title: The Watcher
+title: The Script Shelf
 theme: PaperMod
 
 enableInlineShortcodes: true
@@ -34,8 +34,8 @@ minify:
 
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  description: "Learning Chess from Watching Youtube"
-  author: The Watcher
+  description: "Documenting the process of screenwriting and lessons learned."
+  author: The Script Shelf
   # author: ["Me", "You"] # multiple authors
   ShowPostNavLinks: true
   defaultTheme: auto
@@ -52,16 +52,16 @@ params:
 
   profileMode:
     enabled: true
-    title: "Monkey See, Monkey Do" # optional default will be site title
-    subtitle: "Collection of favorite youtube chess links "
+    title: "The Script Shelf"
+    subtitle: "Documenting the process of screenwriting and lessons learned."
     imageUrl: "profile.webp" # optional
-    imageTitle: "The Watcher" # optional
+    imageTitle: "The Script Shelf" # optional
     imageWidth: 240 # custom size
     imageHeight: 240 # custom size
 
     buttons:
-      - { name: Blog, url: "/owl_wisdom/posts/" }
-      - { name: About, url: "/owl_wisdom/about/" }
+      - { name: Blog, url: "/idea_scriptwriting/posts/" }
+      - { name: About, url: "/idea_scriptwriting/about/" }
       
   taxonomies:
   category: categories
