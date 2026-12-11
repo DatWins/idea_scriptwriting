@@ -77,11 +77,11 @@ menu:
       name: categories
       url: /categories/
       weight: 10
-    - identifier: checklist
-      name: checklist
-      url: /checklist/
-      weight: 15
+    - identifier: eight_sequence
+      name: 8_Sequence
+      url: /eight_sequence/
+      weight: 20
     - identifier: tags
       name: tags
       url: /tags/
-      weight: 20
+      weight: 15
