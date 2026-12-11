@@ -5,8 +5,7 @@ url: "/about/"
 summary: about
 ---
 
-## The Watcher
+## The Script Writer
 
-I learn chess by watching YouTube. This blog collects links and notes from the videos I find most useful — openings, tactics, endgames, and games from the top players.
-
-If a video helped me understand something, it ends up here.
+I love screenwriting. I like to learn and create. This blog collects tips and advice. I am collecting them here so I can review and apply them to my writing. I
+If a video helped me understand something, it ends up here as well.
