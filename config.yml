@@ -82,6 +82,6 @@ menu:
       url: /tags/
       weight: 15
     - identifier: eightsequence
-      name: 8_Sequence
+      name: Eight_Sequence
       url: /eight_sequence/
       weight: 20
